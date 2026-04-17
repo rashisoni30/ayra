@@ -42,10 +42,6 @@ These libraries are used for speech recognition, voice output, and generating AI
 
 ## Installation
 
-Clone the repository:
-
-git clone https://github.com/Nitink420/AYRA-your-artificial-companion.git
-
 Move to the project directory:
 
 cd AYRA-your-artificial-companion
@@ -71,9 +67,3 @@ Possible improvements include:
 * Integration with advanced AI models
 * Additional assistant features
 
-## Author
-
-Nitin Kardam
-AI enthusiast and technology learner
-
-GitHub: https://github.com/Nitink420
